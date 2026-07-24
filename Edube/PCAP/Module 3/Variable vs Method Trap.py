@@ -5,3 +5,9 @@ class DataStream:
     def read(self):
         return "Reading Data Stream..."
 
+stream = DataStream()
+
+try:
+    print(stream.read())
+except TypeError:
+    print("Caught a TypeError! Strings are not callable.")
