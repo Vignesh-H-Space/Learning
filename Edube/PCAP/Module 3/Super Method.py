@@ -10,3 +10,6 @@ class Child(Parent):
     def greet(self):
         return super(Parent, self).greet()
 
+kid = Child()
+
+print(kid.greet())
