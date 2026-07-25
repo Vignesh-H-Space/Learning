@@ -6,3 +6,9 @@ class SystemState:
 
 system = SystemState()
 
+try:
+    print(system.__config__)
+    
+    print(system.__secret)
+except AttributeError:
+    print("Caught an AttributeError!")
