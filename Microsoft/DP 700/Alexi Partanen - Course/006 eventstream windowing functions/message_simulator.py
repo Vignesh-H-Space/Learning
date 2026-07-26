@@ -34,3 +34,10 @@ ENDINGS = [
     "and now it is trending on the internet.", "but it turned out to be a prank.", 
     "and I am still laughing.", "and now they are famous."
 ]
+# Create a producer client to send messages to the event hub
+producer = EventHubProducerClient.from_connection_string(conn_str=CONNECTION_STR, eventhub_name=EVENTHUB_NAME)
+
+def generate_message_id(payload):
+    """Generate a SHA256 hash as a unique message ID."""
+    hash_object = hashlib.sha256(json.dumps(payload, sort_keys=True).encode('utf-8'))
+    return hash_object.hexdigest()
