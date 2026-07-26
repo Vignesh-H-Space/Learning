@@ -41,3 +41,11 @@ def generate_message_id(payload):
     """Generate a SHA256 hash as a unique message ID."""
     hash_object = hashlib.sha256(json.dumps(payload, sort_keys=True).encode('utf-8'))
     return hash_object.hexdigest()
+
+def get_current_timestamp():
+    """Return the current timestamp in ISO 8601 format."""
+    return datetime.now(timezone.utc).isoformat()
+
+def generate_random_message():
+    """Generate a random message by combining elements from different lists."""
+    return f"{random.choice(STARTERS)} {random.choice(SUBJECTS)} {random.choice(ACTIONS)} {random.choice(ENDINGS)}"
