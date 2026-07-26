@@ -49,3 +49,20 @@ def get_current_timestamp():
 def generate_random_message():
     """Generate a random message by combining elements from different lists."""
     return f"{random.choice(STARTERS)} {random.choice(SUBJECTS)} {random.choice(ACTIONS)} {random.choice(ENDINGS)}"
+
+try:
+    while True:
+        # Create a batch
+        event_data_batch = producer.create_batch()
+        
+        # Generate a random message
+        random_message = generate_random_message()
+        
+        # Create the payload
+        payload = {
+            "timestamp": get_current_timestamp(),
+            "message": random_message
+        }
+        
+        # Generate a unique message ID
+        payload["message_id"] = generate_message_id(payload)
