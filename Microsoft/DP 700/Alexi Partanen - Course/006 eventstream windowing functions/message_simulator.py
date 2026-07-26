@@ -66,3 +66,12 @@ try:
         
         # Generate a unique message ID
         payload["message_id"] = generate_message_id(payload)
+
+        # Format the message as JSON
+        message = json.dumps(payload)
+        
+        # Add the JSON-formatted message to the batch
+        event_data_batch.add(EventData(message))
+        
+        # Send the batch of events to the event hub
+        producer.send_batch(event_data_batch)
