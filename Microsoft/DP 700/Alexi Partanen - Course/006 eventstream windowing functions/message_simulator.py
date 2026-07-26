@@ -7,3 +7,6 @@ import hashlib
 import random
 import time
 import json
+
+EVENTHUB_NAME = 'xxxx'
+CONNECTION_STR = 'xxxx'
