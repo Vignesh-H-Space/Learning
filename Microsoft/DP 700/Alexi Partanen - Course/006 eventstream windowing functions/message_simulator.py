@@ -75,3 +75,11 @@ try:
         
         # Send the batch of events to the event hub
         producer.send_batch(event_data_batch)
+
+        print(json.dumps(json.loads(message), indent=4))
+        print("Message sent successfully!")
+        
+        # Sleep for a random interval before sending the next message
+        sleep_time = random.uniform(MIN_DELAY, MAX_DELAY)
+        print(f"Next message in {sleep_time:.2f} seconds...\n")
+        time.sleep(sleep_time)
