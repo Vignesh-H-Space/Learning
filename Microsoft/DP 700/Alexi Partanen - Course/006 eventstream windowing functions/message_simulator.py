@@ -10,3 +10,6 @@ import json
 
 EVENTHUB_NAME = 'xxxx'
 CONNECTION_STR = 'xxxx'
+
+MIN_DELAY = 0  # Minimum delay in seconds
+MAX_DELAY = 10  # Maximum delay in seconds
