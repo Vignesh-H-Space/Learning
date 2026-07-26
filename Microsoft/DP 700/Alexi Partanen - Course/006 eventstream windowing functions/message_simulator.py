@@ -83,3 +83,11 @@ try:
         sleep_time = random.uniform(MIN_DELAY, MAX_DELAY)
         print(f"Next message in {sleep_time:.2f} seconds...\n")
         time.sleep(sleep_time)
+        
+except KeyboardInterrupt:
+    print("Stopped by the user")
+except Exception as e:
+    print(f"Error: {e}")
+finally:
+    # Close the producer
+    producer.close()
