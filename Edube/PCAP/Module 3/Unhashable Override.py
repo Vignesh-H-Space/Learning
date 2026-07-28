@@ -8,3 +8,9 @@ class Coordinate:
 
 p1 = Coordinate(1, 2)
 p2 = Coordinate(1, 2)
+
+try:
+    my_set = {p1, p2}
+    print(len(my_set))
+except TypeError:
+    print("Caught a TypeError!")
