@@ -9,3 +9,9 @@ class Sensor:
     @value.setter
     def value(self, val):
         self._value = val
+        
+
+class CalibratedSensor(Sensor):
+    @property
+    def value(self):
+        return super().value + 10
