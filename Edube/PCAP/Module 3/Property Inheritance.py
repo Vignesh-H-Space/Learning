@@ -15,3 +15,10 @@ class CalibratedSensor(Sensor):
     @property
     def value(self):
         return super().value + 10
+
+s = CalibratedSensor()
+try:
+    s.value = 50
+    print(s.value)
+except AttributeError:
+    print("Caught an AttributeError!")
