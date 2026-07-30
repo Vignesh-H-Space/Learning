@@ -12,3 +12,11 @@ class DataStream:
         value = self.data[self.index]
         self.index += 1
         return value
+
+stream = DataStream([10, 20, 30])
+
+list_one = list(stream)
+list_two = list(stream)
+
+print(len(list_one))
+print(len(list_two))
