@@ -14,3 +14,7 @@ class BaseNode(metaclass=RegistryMeta):
 class AlphaNode(BaseNode):
     def process(self, data):
         return data + 10
+
+class BetaNode(BaseNode):
+    def process(self, data):
+        return data * 2
