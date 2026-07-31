@@ -30,3 +30,9 @@ def run_pipeline(start_val):
         node = node_class()
         current = node.process(current)
     return current
+
+result = run_pipeline(5)
+
+print(len(RegistryMeta.registry))
+print(issubclass(GammaNode, BaseNode))
+print(result)
