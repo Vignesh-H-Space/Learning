@@ -7,3 +7,10 @@ class RegistryMeta(type):
             mcs.registry[name] = cls
         return cls
 
+class BaseNode(metaclass=RegistryMeta):
+    def process(self, data):
+        return data
+
+class AlphaNode(BaseNode):
+    def process(self, data):
+        return data + 10
