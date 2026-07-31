@@ -23,3 +23,10 @@ class GammaNode(AlphaNode, BetaNode):
     def process(self, data):
         data = super().process(data)
         return data - 5
+
+def run_pipeline(start_val):
+    current = start_val
+    for name, node_class in RegistryMeta.registry.items():
+        node = node_class()
+        current = node.process(current)
+    return current
