@@ -18,3 +18,8 @@ class AlphaNode(BaseNode):
 class BetaNode(BaseNode):
     def process(self, data):
         return data * 2
+
+class GammaNode(AlphaNode, BetaNode):
+    def process(self, data):
+        data = super().process(data)
+        return data - 5
