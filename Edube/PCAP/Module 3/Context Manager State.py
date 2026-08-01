@@ -19,3 +19,12 @@ with Transaction(database) as db:
     db["users"] = 20
     db["status"] = "maintenance"
     db["config"] = "loaded"
+            
+with Transaction(database) as db:
+    db["users"] = 50
+    db["status"] = "offline"
+    raise ValueError()
+
+print(len(database))
+print(database["users"])
+print(database.get("config", "missing"))
