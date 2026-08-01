@@ -9,3 +9,11 @@ class AccessControl:
                 return fn(*args, **kwargs)
             raise PermissionError()
         return wrapper
+
+@AccessControl("USER")
+def delete_file(filename):
+    return f"{filename} deleted"
+
+@AccessControl("ADMIN")
+def create_file(filename):
+    return f"{filename} created"
