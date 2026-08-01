@@ -24,3 +24,10 @@ class Gamma(Beta):
     def __init__(self):
         self.log.append("GammaInit")
         super().__init__()
+
+
+g = Gamma()
+
+print(len(g.log))
+print(g.log[0])
+print(g.log[-1])
