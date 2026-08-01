@@ -12,3 +12,10 @@ class Transaction:
             self.db.clear()
             self.db.update(self.snapshot)
         return True
+
+database = {"users": 10, "status": "active"}
+
+with Transaction(database) as db:
+    db["users"] = 20
+    db["status"] = "maintenance"
+    db["config"] = "loaded"
