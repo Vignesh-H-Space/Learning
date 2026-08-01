@@ -16,3 +16,11 @@ class Beta(Alpha):
     def __init__(self):
         super().__init__()
         self.log.append("BetaInit")
+        
+class Gamma(Beta):
+    def __new__(cls, *args, **kwargs):
+        return Alpha.__new__(cls)
+
+    def __init__(self):
+        self.log.append("GammaInit")
+        super().__init__()
