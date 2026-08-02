@@ -1,0 +1,7 @@
+class PluginBase:
+    plugins = []
+
+    def __init_subclass__(cls, **kwargs):
+        super().__init_subclass__(**kwargs)
+        if hasattr(cls, 'process'):
+            cls.plugins.append(cls)
