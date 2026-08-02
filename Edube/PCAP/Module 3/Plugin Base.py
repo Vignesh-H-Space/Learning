@@ -22,3 +22,11 @@ class BrokenPlugin(PluginBase):
         return "Broken"
         
 BrokenPlugin.plugins.clear()
+
+
+try:
+    print(len(PluginBase.plugins))
+    print(len(AudioPlugin.plugins))
+    print(len(VideoPlugin.plugins))
+except Exception as e:
+    print(type(e).__name__)
