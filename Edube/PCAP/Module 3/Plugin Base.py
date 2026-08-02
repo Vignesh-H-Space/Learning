@@ -9,3 +9,10 @@ class PluginBase:
 class AudioPlugin(PluginBase):
     def process(self):
         return "Audio"
+    
+class VideoPlugin(PluginBase):
+    pass
+
+class HDVideoPlugin(VideoPlugin):
+    def process(self):
+        return "HD Video"
