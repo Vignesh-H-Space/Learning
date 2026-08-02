@@ -16,3 +16,9 @@ class VideoPlugin(PluginBase):
 class HDVideoPlugin(VideoPlugin):
     def process(self):
         return "HD Video"
+    
+class BrokenPlugin(PluginBase):
+    def process(self):
+        return "Broken"
+        
+BrokenPlugin.plugins.clear()
