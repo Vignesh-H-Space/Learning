@@ -6,3 +6,10 @@ class ReadOnlyField:
         if instance is None:
             return self
         return self.value
+    
+class Configuration:
+    mode = ReadOnlyField("PROD")
+    
+    def __init__(self):
+        self.mode = "DEV"
+        self.debug = True
