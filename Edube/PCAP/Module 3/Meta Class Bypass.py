@@ -14,3 +14,7 @@ class Service(metaclass=Meta):
         instance = super().__new__(cls)
         instance.created = True
         return instance
+
+    def __init__(self, name):
+        self.name = name
+        self.attempts = 1
