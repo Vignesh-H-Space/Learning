@@ -8,3 +8,9 @@ class Meta(type):
             return instance
         cls._registry[cls].attempts += 1
         return cls._registry[cls]
+
+class Service(metaclass=Meta):
+    def __new__(cls, *args, **kwargs):
+        instance = super().__new__(cls)
+        instance.created = True
+        return instance
