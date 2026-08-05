@@ -18,3 +18,11 @@ class Service(metaclass=Meta):
     def __init__(self, name):
         self.name = name
         self.attempts = 1
+        
+s1 = Service("Auth")
+s2 = Service("Database")
+
+print(s1 is s2)
+print(s1.name)
+print(s2.name)
+print(s1.attempts)
