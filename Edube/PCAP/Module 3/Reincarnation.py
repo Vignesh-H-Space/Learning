@@ -20,3 +20,10 @@ try:
     
     del g.shield
     shield_2 = getattr(g, 'shield', -1)
+    
+    del g.health
+    health_1 = getattr(g, 'health', -1)
+    
+    print(shield_1, shield_2, health_1)
+except AttributeError:
+    print("Caught an AttributeError")
