@@ -11,3 +11,12 @@ class Guardian:
                 super().__delattr__(name)
         else:
             super().__delattr__(name)
+
+g = Guardian()
+
+try:
+    del g.shield
+    shield_1 = getattr(g, 'shield', -1)
+    
+    del g.shield
+    shield_2 = getattr(g, 'shield', -1)
