@@ -17,3 +17,18 @@ secure_storage = {
     k1: "Secret Data A",
     k2: "Secret Data B"
 }
+
+k1.code = "OMEGA"
+
+print(len(secure_storage))
+
+try:
+    print(secure_storage[k1])
+except KeyError:
+    print("KeyError: k1")
+    
+try:
+    print(secure_storage[VaultKey("ALPHA")])
+except KeyError:
+    print("KeyError: ALPHA")
+
