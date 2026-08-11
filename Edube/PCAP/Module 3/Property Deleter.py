@@ -14,3 +14,18 @@ class Configuration:
     def mode(self):
         self._mode = "DEFAULT"
 
+cfg = Configuration()
+cfg.mode = "DEV"
+
+del cfg.mode
+r1 = cfg.mode
+
+del Configuration.mode
+
+try:
+    r2 = cfg.mode
+except AttributeError:
+    r2 = "Missing"
+
+print(r1)
+print(r2)
