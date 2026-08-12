@@ -19,3 +19,12 @@ check_one = 8 in stream
 check_two = 6 in stream
 check_three = 10 in stream
 
+try:
+    check_four = next(stream)
+except StopIteration:
+    check_four = "Empty"
+
+print(check_one)
+print(check_two)
+print(check_three)
+print(check_four)
