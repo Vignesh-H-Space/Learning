@@ -12,3 +12,10 @@ class NumberStream:
         current = self.value
         self.value += 1
         return current
+
+stream = NumberStream(5)
+
+check_one = 8 in stream
+check_two = 6 in stream
+check_three = 10 in stream
+
