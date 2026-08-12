@@ -9,3 +9,13 @@ class SlotB:
     
     def __init__(self):
         self.beta = 2
+
+class SlotC(SlotA):
+    __slots__ = ['gamma']
+
+try:
+    class SlotD(SlotA, SlotB):
+        __slots__ = ['delta']
+    res1 = "Success"
+except TypeError:
+    res1 = "TypeError"
