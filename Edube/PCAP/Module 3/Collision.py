@@ -19,3 +19,19 @@ try:
     res1 = "Success"
 except TypeError:
     res1 = "TypeError"
+
+obj = SlotC()
+obj.alpha = 10
+obj.gamma = 20
+
+try:
+    obj.beta = 30
+    res2 = "Added"
+except AttributeError:
+    res2 = "AttributeError"
+
+print(res1)
+print(res2)
+print(hasattr(obj, '__dict__'))
+
+
