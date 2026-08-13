@@ -14,3 +14,8 @@ DynamicChild = type('DynamicChild', (BaseDynamic,), {
 obj = DynamicChild(5)
 r1 = obj.get_val()
 r2 = obj.multiplier
+
+try:
+    DynamicChild.multiplier = 20
+    r3 = obj.multiplier
+    r4 = BaseDynamic.multiplier
