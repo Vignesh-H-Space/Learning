@@ -10,3 +10,7 @@ DynamicChild = type('DynamicChild', (BaseDynamic,), {
     '__init__': init_func,
     'get_val': get_val
 })
+
+obj = DynamicChild(5)
+r1 = obj.get_val()
+r2 = obj.multiplier
