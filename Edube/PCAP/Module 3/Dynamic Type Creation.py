@@ -23,3 +23,8 @@ try:
 except Exception:
     r3 = "Error"
     r4 = "Error"
+    
+print(r1)
+print(r2)
+print(r3)
+print(r4)
