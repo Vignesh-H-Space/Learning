@@ -3,3 +3,10 @@ def init_func(self, val):
 
 def get_val(self):
     return self.val * 2
+
+BaseDynamic = type('BaseDynamic', (), {'multiplier': 10})
+
+DynamicChild = type('DynamicChild', (BaseDynamic,), {
+    '__init__': init_func,
+    'get_val': get_val
+})
