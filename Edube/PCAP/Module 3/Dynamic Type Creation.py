@@ -19,3 +19,7 @@ try:
     DynamicChild.multiplier = 20
     r3 = obj.multiplier
     r4 = BaseDynamic.multiplier
+    
+except Exception:
+    r3 = "Error"
+    r4 = "Error"
