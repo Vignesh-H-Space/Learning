@@ -23,3 +23,8 @@ try:
     r3 = hasattr(sensor, "humidity")
 except Exception as e:
     r3 = type(e).__name__
+    
+
+print(r1)
+print(r2)
+print(r3)
